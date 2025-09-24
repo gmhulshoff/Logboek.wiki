@@ -1,1 +1,1 @@
-Welcome to the Logboek wiki!
+[Docu](https://github.com/gmhulshoff/Logboek/wiki/Docu)
